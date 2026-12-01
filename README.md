@@ -336,7 +336,7 @@ Skills Gained
 - Learned how data travels between devices over a network.
 - Explored the functions of different networking layers.
 - Understood the importance of network models in communication.
-<img width="1581" height="601" alt="" src="https://th.bing.com/th/id/OIP.woag5hQlEiknYUk2eFC-WwHaDt?w=324&h=175&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" />
+<img width="1581" height="601" alt="" src="https://th.bing.com/th/id/OIP.3Ow-iBSZBD4nkPa2eiE8mwHaEB?w=299&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" />
 
 ## Skills Gained
 
