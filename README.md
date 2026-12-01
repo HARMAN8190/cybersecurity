@@ -1032,7 +1032,7 @@ Testing Activities
 - Project Management
 - Technical Communication
 
-##** Final Learning Outcomes
+## Final Learning Outcomes
 
 - Developed an understanding of cybersecurity fundamentals.
 - Gained knowledge of OSINT and reconnaissance.
@@ -1043,7 +1043,7 @@ Testing Activities
 - Learned software testing and error checking.
 - Improved technical documentation and presentation skills.
 
-##** Conclusion
+## Conclusion
 
 The 35-day cybersecurity training helped me build foundational knowledge of cybersecurity, networking, OSINT, cryptography and Python programming. Through theoretical learning and practical exercises, I gained exposure to different cybersecurity tools and learned the importance of ethical practices, data protection and system security.
 
