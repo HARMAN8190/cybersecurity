@@ -417,8 +417,7 @@ nmap -h
 - Understood ASCII and hexadecimal representations.
 - Practiced converting encoded data into its original form.
 - Understood the difference between encoding and encryption.
-<img width="1920" height="1080" alt="Screenshot 2026-12-01 202427.png" src="https://github.com/user-attachments/assets/0db28b84-93d9-4b9b-8503-2a7732e4ea79" />
-Practical Work
+<img width="1582" height="450" alt="Screenshot 2026-12-01 202427" src="https://github.com/user-attachments/assets/95fb9ddb-cdbc-418d-935a-5636c44a9e28" />
 
 - Practiced basic Base64 encoding and decoding.
 - Explored different text representation formats.
@@ -446,6 +445,12 @@ Practical Work
 - Studied the importance of secure key sharing.
 - Learned the basic concept of Diffie-Hellman key exchange.
 - Understood why key management is important for secure communication.
+<img width="1572" height="688" alt="image" src="https://github.com/user-attachments/assets/6f57fef6-f630-4e3b-a5f3-6860b9640c91" />
+
+<img width="933" height="543" alt="Screenshot 2026-12-01 205943" src="https://github.com/user-attachments/assets/9654f424-9c03-421d-9c07-04ef51bac610" />
+
+<img width="902" height="520" alt="image" src="https://github.com/user-attachments/assets/0f22282c-bf50-4994-ac61-dd4678db515a" />
+
 
 ## Skills Gained
 
@@ -470,8 +475,8 @@ Practical Work
 - Studied the SHA-256 hashing algorithm.
 - Learned how hash values are used to verify data integrity.
 - Understood the difference between hashing and encryption.
-<img width="1920" height="1080" alt="Screenshot 2026-12-01 202932.png" src="https://github.com/user-attachments/assets/0db28b84-93d9-4b9b-8503-2a7732e4ea79" />
-Commands Practiced
+<img width="1577" height="685" alt="image" src="https://github.com/user-attachments/assets/b1262a5e-8832-4d15-9f23-b701d533d1d6" />
+
 
 sha256sum filename.txt
 
@@ -497,6 +502,7 @@ sha256sum filename.txt
 - Learned about the importance of salts in password hashing.
 - Explored common hash security concepts.
 - Understood the importance of secure password storage methods.
+<img width="1587" height="818" alt="image" src="https://github.com/user-attachments/assets/f0e62a6b-e609-4a6b-936e-fff8336f9241" />
 
 ## Skills Gained
 
@@ -521,6 +527,7 @@ sha256sum filename.txt
 - Studied integers, strings and floating-point values.
 - Practiced input and output statements.
 - Learned basic Python syntax and program structure.
+<img width="3000" height="2000" alt="image" src="https://github.com/user-attachments/assets/68dfcc1b-de2b-4a49-aa58-66f10b67f5c7" />
 
 Programs Practiced
 
