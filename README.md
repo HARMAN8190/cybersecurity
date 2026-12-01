@@ -359,6 +359,8 @@ Skills Gained
 - Studied different types of network ports.
 - Learned about open, closed and filtered ports.
 - Explored the importance of authorized network scanning.
+<img width="1581" height="601" alt="" src="<img width="1888" height="862" alt="image" src="https://github.com/user-attachments/assets/dacb8bc4-df88-48b4-a71c-2f21d963b65f" />
+" />
 
 Commands Practiced
 
