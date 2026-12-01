@@ -391,7 +391,8 @@ nmap -h
 - Studied symmetric encryption and its working.
 - Learned about asymmetric encryption using public and private keys.
 - Understood how cryptography protects sensitive information.
-  <img width="1920" height="1080" alt="Screenshot 2026-12-01 201154" src=""C:\Users\Dell\Pictures\Screenshots\Screenshot 2026-12-01 201154.png"f" />
+  
+<img width="675" height="691" alt="Screenshot 2026-12-01 201154" src="https://github.com/user-attachments/assets/c7ee151a-74b7-4a24-a4ae-3b4d1fc27b55" />
 
 ## Skills Gained
 
