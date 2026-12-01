@@ -2,7 +2,7 @@
 
 This repository contains my daily learning progress during my cybersecurity training. It includes the concepts I learned, practical activities, tools used, and screenshots of my work.
 
-# 📅 Day 1 – 25-06-2026
+# Day 1 – 25-06-2026
 
 ## Topics Covered
 - Introduction to Cybersecurity
@@ -19,7 +19,7 @@ This repository contains my daily learning progress during my cybersecurity trai
 <img width="1920" height="1080" alt="Screenshot 2026-07-17 111104" src="https://github.com/user-attachments/assets/cf0723dc-e437-4e67-9ff3-81f28d46abf2" />
 
 
-# 📅 Day 2 – 26-06-2026
+# Day 2 – 26-06-2026
 
 ## Topics Covered
 - TryHackMe Platform
@@ -38,7 +38,7 @@ This repository contains my daily learning progress during my cybersecurity trai
 <img width="1089" height="771" alt="image" src="https://github.com/user-attachments/assets/f1978f5c-fc81-49cb-905f-43aaa9d22ece" />
 
 
-# 📅 Day 3 – 27-06-2026
+# Day 3 – 27-06-2026
 
 ## Topics Covered
 - Beginner Practice on TryHackMe
@@ -57,7 +57,7 @@ This repository contains my daily learning progress during my cybersecurity trai
 <img width="1800" height="870" alt="Screenshot 2026-07-17 111518" src="https://github.com/user-attachments/assets/d2799aec-d986-4699-b647-a0902ba94178" />
 
 
-# 📅 Day 4 – 28-06-2026
+# Day 4 – 28-06-2026
 
 ## Topics Covered
 - Searchlight Room
@@ -78,7 +78,7 @@ This repository contains my daily learning progress during my cybersecurity trai
 <img width="1732" height="907" alt="Screenshot 2026-07-17 111625" src="https://github.com/user-attachments/assets/1fc424b0-2deb-46c7-9b51-ab4684ea563e" />
 
 
-# 📅 Day 5 – 29-06-2026
+#Day 5 – 29-06-2026
 
 ## Topics Covered
 - Searchlight Room Completion
@@ -101,7 +101,7 @@ This repository contains my daily learning progress during my cybersecurity trai
 <img width="1732" height="907" alt="Screenshot 2026-07-17 111625" src="https://github.com/user-attachments/assets/068e2c86-fe58-4685-a57a-314d22c91e0a" />
 
 
-# 📅 Day 6 – 30-06-2026
+# Day 6 – 30-06-2026
 
 ## Topics Covered
 - OSINT Revision
@@ -126,7 +126,7 @@ This repository contains my daily learning progress during my cybersecurity trai
 <img width="1697" height="891" alt="Screenshot 2026-07-20 091451" src="https://github.com/user-attachments/assets/61aa6b83-69bd-410e-9911-948508650e56" />
 
 
-# 📅 Day 7 – 01-07-2026
+#Day 7 – 01-07-2026
 
 ## Topics Covered
 - VirtualBox Installation
@@ -174,7 +174,7 @@ grep
 - Terminal Navigation
 
 
-# 📅 Day 8 – 02-07-2026
+# Day 8 – 02-07-2026
 
 ## Topics Covered
 - Passive Reconnaissance
@@ -252,7 +252,7 @@ nc example.com 80
 - Network Reconnaissance
 
 
-# 📅 Day 9 – 03-07-2026
+# Day 9 – 03-07-2026
 
 ## Topics Covered
 - Image Geolocation
@@ -274,7 +274,7 @@ nc example.com 80
 <img width="1697" height="891" alt="Screenshot 2026-07-20 091451" src="https://github.com/user-attachments/assets/40a48210-a796-4ebb-bb72-4b321fd40048" />
 
 
-# 📅 Day 10 – 04-07-2026
+# Day 10 – 04-07-2026
 
 ## Topics Covered
 - Networking Fundamentals
@@ -302,7 +302,733 @@ nc example.com 80
 - LAN Concepts
 - Network Communication
 
+Day 11 – 05-07-2026
 
+Topics Covered
+
+- Networking Fundamentals
+- OSI Model
+- TCP/IP Model
+
+What I Learned
+
+- Studied the seven layers of the OSI model.
+- Understood the TCP/IP model and its layers.
+- Learned how data travels between devices over a network.
+- Explored the functions of different networking layers.
+- Understood the importance of network models in communication.
+
+Skills Gained
+
+- OSI Model Understanding
+- TCP/IP Fundamentals
+- Network Communication
+- Networking Concepts
+
+Day 12 – 06-07-2026
+
+Topics Covered
+
+- Introduction to Nmap
+- Network Scanning
+- Port Scanning
+
+What I Learned
+
+- Learned about Nmap and its importance in cybersecurity.
+- Understood the concept of network scanning.
+- Studied different types of network ports.
+- Learned about open, closed and filtered ports.
+- Explored the importance of authorized network scanning.
+
+Commands Practiced
+
+nmap --version
+nmap -h
+
+Skills Gained
+
+- Nmap Basics
+- Network Scanning Concepts
+- Port Identification
+- Network Security Awareness
+
+Day 13 – 07-07-2026
+
+Topics Covered
+
+- Introduction to Cryptography
+- Symmetric Encryption
+- Asymmetric Encryption
+- Plaintext and Ciphertext
+
+What I Learned
+
+- Learned the meaning and importance of cryptography.
+- Understood plaintext and ciphertext.
+- Studied symmetric encryption and its working.
+- Learned about asymmetric encryption using public and private keys.
+- Understood how cryptography protects sensitive information.
+
+Skills Gained
+
+- Cryptography Fundamentals
+- Encryption Concepts
+- Symmetric and Asymmetric Encryption
+- Information Security
+
+Day 14 – 08-07-2026
+
+Topics Covered
+
+- Encoding and Decoding
+- Base64
+- ASCII
+- Hexadecimal Representation
+
+What I Learned
+
+- Learned the concepts of encoding and decoding.
+- Explored Base64 encoding and decoding.
+- Understood ASCII and hexadecimal representations.
+- Practiced converting encoded data into its original form.
+- Understood the difference between encoding and encryption.
+
+Practical Work
+
+- Practiced basic Base64 encoding and decoding.
+- Explored different text representation formats.
+
+Skills Gained
+
+- Base64 Encoding
+- Decoding
+- Data Representation
+- Cryptography Basics
+
+Day 15 – 09-07-2026
+
+Topics Covered
+
+- Cryptographic Key Sharing
+- Public Key
+- Private Key
+- Key Exchange
+
+What I Learned
+
+- Learned about cryptographic keys.
+- Understood the purpose of public and private keys.
+- Studied the importance of secure key sharing.
+- Learned the basic concept of Diffie-Hellman key exchange.
+- Understood why key management is important for secure communication.
+
+Skills Gained
+
+- Key Management Concepts
+- Public Key Cryptography
+- Secure Communication
+- Key Exchange Fundamentals
+
+Day 16 – 10-07-2026
+
+Topics Covered
+
+- Introduction to Hashing
+- SHA-256
+- Hash Verification
+- Hash Security
+
+What I Learned
+
+- Learned about hashing and its importance in cybersecurity.
+- Understood how hashing converts data into a fixed-length hash value.
+- Studied the SHA-256 hashing algorithm.
+- Learned how hash values are used to verify data integrity.
+- Understood the difference between hashing and encryption.
+
+Commands Practiced
+
+sha256sum filename.txt
+
+Skills Gained
+
+- Hash Generation
+- SHA-256
+- Data Integrity Verification
+- Hashing Concepts
+
+Day 17 – 11-07-2026
+
+Topics Covered
+
+- Hash Security
+- Password Hashing
+- Hash Verification
+
+What I Learned
+
+- Studied how password hashes are used for secure password storage.
+- Understood why passwords should not be stored in plain text.
+- Learned about the importance of salts in password hashing.
+- Explored common hash security concepts.
+- Understood the importance of secure password storage methods.
+
+Skills Gained
+
+- Password Security Awareness
+- Hash Verification
+- Data Protection
+- Cryptographic Concepts
+
+Day 18 – 12-07-2026
+
+Topics Covered
+
+- Python Basics
+- Introduction to Python
+- Variables and Data Types
+- Input and Output
+
+What I Learned
+
+- Learned the introduction and applications of Python programming.
+- Understood variables and different data types.
+- Studied integers, strings and floating-point values.
+- Practiced input and output statements.
+- Learned basic Python syntax and program structure.
+
+Programs Practiced
+
+name = input("Enter your name: ")
+print("Welcome", name)
+
+Skills Gained
+
+- Python Fundamentals
+- Variables and Data Types
+- Input and Output
+- Basic Programming
+
+Day 19 – 13-07-2026
+
+Topics Covered
+
+- Python Lists
+- Python Operators
+- List Operations
+
+What I Learned
+
+- Learned about lists in Python.
+- Understood indexing and accessing list elements.
+- Practiced adding and removing elements.
+- Studied arithmetic, comparison and logical operators.
+- Explored how lists store multiple values.
+
+Programs Practiced
+
+numbers = [10, 20, 30, 40]
+
+print(numbers)
+print(numbers[0])
+
+numbers.append(50)
+print(numbers)
+
+Skills Gained
+
+- List Handling
+- Python Operators
+- Indexing
+- Basic Programming Logic
+
+Day 20 – 14-07-2026
+
+Topics Covered
+
+- Python Tuples
+- Python Sets
+- Data Structures
+
+What I Learned
+
+- Learned about tuples and their characteristics.
+- Understood that tuples are immutable.
+- Studied sets and their unique elements.
+- Practiced basic tuple and set operations.
+- Understood the differences between lists, tuples and sets.
+
+Programs Practiced
+
+my_tuple = (10, 20, 30)
+print(my_tuple)
+
+my_set = {10, 20, 30, 20}
+print(my_set)
+
+Skills Gained
+
+- Tuple Handling
+- Set Operations
+- Python Data Structures
+- Data Organization
+
+Day 21 – 15-07-2026
+
+Topics Covered
+
+- Python Dictionaries
+- Key-Value Pairs
+- Dictionary Operations
+
+What I Learned
+
+- Learned about dictionaries in Python.
+- Understood the concept of key-value pairs.
+- Practiced creating and accessing dictionary elements.
+- Learned how to add, update and delete dictionary values.
+- Explored the use of dictionaries for storing structured information.
+
+Programs Practiced
+
+student = {
+    "name": "Student",
+    "course": "Cybersecurity",
+    "year": 2026
+}
+
+print(student)
+print(student["course"])
+
+Skills Gained
+
+- Dictionary Handling
+- Key-Value Mapping
+- Data Organization
+- Python Programming
+
+Day 22 – 16-07-2026
+
+Topics Covered
+
+- Conditional Statements
+- If Statement
+- If-Else Statement
+- If-Elif-Else
+
+What I Learned
+
+- Learned about conditional statements in Python.
+- Understood how conditions control program execution.
+- Practiced if, elif and else statements.
+- Explored decision-making in programming.
+- Developed basic programs using conditional logic.
+
+Programs Practiced
+
+number = int(input("Enter a number: "))
+
+if number > 0:
+    print("Positive number")
+elif number < 0:
+    print("Negative number")
+else:
+    print("Zero")
+
+Skills Gained
+
+- Decision Making
+- Conditional Logic
+- Python Programming
+- Problem Solving
+
+Day 23 – 17-07-2026
+
+Topics Covered
+
+- For Loops
+- While Loops
+- Loop Control Statements
+
+What I Learned
+
+- Learned about for and while loops.
+- Understood how loops reduce repetitive coding.
+- Practiced iterating through sequences.
+- Studied break and continue statements.
+- Developed basic programs using loops.
+
+Programs Practiced
+
+for i in range(1, 6):
+    print(i)
+
+count = 1
+
+while count <= 5:
+    print(count)
+    count += 1
+
+Skills Gained
+
+- Looping Concepts
+- Iteration
+- Program Control
+- Logical Thinking
+
+Day 24 – 18-07-2026
+
+Topics Covered
+
+- Python OS Module
+- File and Directory Operations
+- Operating System Interaction
+
+What I Learned
+
+- Learned about the Python OS module.
+- Explored file and directory information.
+- Understood how Python interacts with the operating system.
+- Practiced checking the current working directory.
+- Learned basic directory management operations.
+
+Programs Practiced
+
+import os
+
+print(os.getcwd())
+print(os.listdir())
+
+Skills Gained
+
+- OS Module
+- Directory Handling
+- File System Basics
+- Python Modules
+
+Day 25 – 19-07-2026
+
+Topics Covered
+
+- Python re Module
+- Regular Expressions
+- Pattern Matching
+- Password Strength Checker
+
+What I Learned
+
+- Learned about the Python re module.
+- Understood regular expressions and pattern matching.
+- Studied how patterns can be used to validate text.
+- Learned basic password validation conditions.
+- Explored how regular expressions can help identify password characteristics.
+
+Programs Practiced
+
+import re
+
+password = input("Enter password: ")
+
+if len(password) >= 8 and re.search(r"[A-Z]", password):
+    print("Password meets basic checks")
+else:
+    print("Password needs improvement")
+
+Skills Gained
+
+- Regular Expressions
+- Pattern Matching
+- Password Validation
+- Python Programming
+
+Day 26 – 20-07-2026
+
+Topics Covered
+
+- File Handling in Python
+- Reading and Writing Files
+- File Hashing
+- SHA-256
+
+What I Learned
+
+- Learned how to open and close files in Python.
+- Practiced reading and writing file contents.
+- Understood text and binary file handling.
+- Learned how to calculate SHA-256 hash values.
+- Explored how hashing helps verify file integrity.
+
+Programs Practiced
+
+with open("sample.txt", "r") as file:
+    content = file.read()
+    print(content)
+
+Skills Gained
+
+- File Handling
+- File Reading and Writing
+- SHA-256 Hashing
+- Data Integrity
+
+Day 27 – 21-07-2026
+
+Topics Covered
+
+- Comparing File Hashes
+- Storing File Hashes
+- File Integrity Verification
+
+What I Learned
+
+- Learned how to generate and store file hash values.
+- Understood how two hash values can be compared.
+- Practiced identifying changes in files through hash comparison.
+- Explored how file integrity monitoring works.
+- Understood the importance of maintaining original hash records.
+
+Practical Work
+
+- Generated SHA-256 hashes for sample files.
+- Stored hash values.
+- Compared previously stored and newly generated hashes.
+- Observed how file changes affect hash values.
+
+Skills Gained
+
+- Hash Comparison
+- File Integrity Checking
+- Data Verification
+- Python File Operations
+
+Day 28 – 22-07-2026
+
+Topics Covered
+
+- Introduction to Phishing
+- Types of Phishing
+- Phishing Detection
+- Cybersecurity Awareness
+
+What I Learned
+
+- Learned about phishing and its working principles.
+- Studied email phishing and website phishing.
+- Understood common warning signs of suspicious messages.
+- Learned how fake links and misleading websites can be identified.
+- Explored preventive measures to stay protected from phishing attacks.
+
+Skills Gained
+
+- Phishing Awareness
+- Threat Identification
+- Link Safety Awareness
+- Cybersecurity Knowledge
+
+Day 29 – 23-07-2026
+
+Topics Covered
+
+- Encryption
+- Decryption
+- Cryptographic Techniques
+- Data Protection
+
+What I Learned
+
+- Revised the concepts of encryption and decryption.
+- Understood how plaintext is converted into ciphertext.
+- Learned how encrypted information is converted back into readable data.
+- Explored the importance of cryptographic keys.
+- Practiced a basic educational encryption-decryption program.
+
+Skills Gained
+
+- Encryption Concepts
+- Decryption Concepts
+- Data Protection
+- Cryptography Fundamentals
+
+Day 30 – 24-07-2026
+
+Topics Covered
+
+- Cybersecurity Toolkits
+- Security Tools
+- Tool Functionality
+- Practical Applications
+
+What I Learned
+
+- Explored different cybersecurity tools and their applications.
+- Studied tools used for OSINT and network analysis.
+- Understood the purpose of password security tools.
+- Learned about file integrity verification tools.
+- Explored how different tools support cybersecurity assessments.
+
+Skills Gained
+
+- Cybersecurity Tool Awareness
+- Tool Identification
+- Practical Knowledge
+- Security Assessment Fundamentals
+
+Day 31 – 25-07-2026
+
+Topics Covered
+
+- Project Testing
+- Error Checking
+- Debugging
+- Software Testing Fundamentals
+
+What I Learned
+
+- Learned why testing is important in project development.
+- Studied basic testing methods.
+- Understood how to identify errors in Python programs.
+- Practiced checking expected and actual outputs.
+- Learned how debugging improves program reliability.
+
+Skills Gained
+
+- Software Testing
+- Error Detection
+- Debugging
+- Problem Solving
+
+Day 32 – 26-07-2026
+
+Topics Covered
+
+- Testing Password Strength Checker
+- Testing File Integrity
+
+What I Learned
+
+- Tested the password strength checker using different test cases.
+- Checked password validation conditions.
+- Verified file integrity through SHA-256 hash comparison.
+- Compared stored and newly generated hash values.
+- Identified errors and checked the accuracy of results.
+
+Testing Activities
+
+- Password validation testing.
+- File hash comparison testing.
+- Result verification.
+- Error identification.
+
+Skills Gained
+
+- Functional Testing
+- Test Case Preparation
+- Hash Verification
+- Error Detection
+
+Day 33 – 27-07-2026
+
+Topics Covered
+
+- Testing Network Scanner
+- Testing OSINT Toolkits
+- Network Scanning Verification
+- OSINT Result Verification
+
+What I Learned
+
+- Tested network scanning functionality in an authorized lab environment.
+- Checked network discovery results.
+- Explored OSINT toolkit functionality.
+- Verified information-gathering results using permitted public sources.
+- Reviewed the accuracy and functionality of the tools.
+
+Testing Activities
+
+- Network scanner functionality testing.
+- OSINT toolkit testing.
+- Result verification.
+- Error checking.
+
+Skills Gained
+
+- Network Testing
+- OSINT Testing
+- Result Analysis
+- Functional Verification
+
+Day 34 – 28-07-2026
+
+Topics Covered
+
+- Testing Encryption and Decryption
+- Project Error Checking
+- Output Verification
+- Final Project Review
+
+What I Learned
+
+- Tested the encryption and decryption program.
+- Verified whether encrypted information could be decrypted correctly.
+- Checked program outputs using different test inputs.
+- Identified and corrected errors.
+- Reviewed the overall functionality of the developed tools.
+
+Testing Activities
+
+- Encryption functionality testing.
+- Decryption verification.
+- Output comparison.
+- Error checking.
+
+Skills Gained
+
+- Encryption Testing
+- Output Verification
+- Debugging
+- Project Validation
+
+Day 35 – 29-07-2026
+
+Topics Covered
+
+- Project Documentation
+- Project Presentation Preparation
+- Final Project Review
+
+What I Learned
+
+- Prepared documentation of the cybersecurity training project.
+- Organized project objectives and working methodology.
+- Documented the tools and technologies used.
+- Added testing observations and project outcomes.
+- Prepared the final project presentation.
+- Reviewed the complete training journey and practical work.
+
+Skills Gained
+
+- Technical Documentation
+- Presentation Skills
+- Project Management
+- Technical Communication
+
+Final Learning Outcomes
+
+- Developed an understanding of cybersecurity fundamentals.
+- Gained knowledge of OSINT and reconnaissance.
+- Learned networking and Nmap scanning concepts.
+- Understood cryptography, encoding, decoding and hashing.
+- Practiced Python programming and file handling.
+- Developed basic cybersecurity tools.
+- Learned software testing and error checking.
+- Improved technical documentation and presentation skills.
+
+Conclusion
+
+The 35-day cybersecurity training helped me build foundational knowledge of cybersecurity, networking, OSINT, cryptography and Python programming. Through theoretical learning and practical exercises, I gained exposure to different cybersecurity tools and learned the importance of ethical practices, data protection and system security.
+
+End of 35-Day Cybersecurity Training Diary.
 
 
 **Learning in Progress...**
