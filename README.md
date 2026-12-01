@@ -468,7 +468,7 @@ Practical Work
 - Studied the SHA-256 hashing algorithm.
 - Learned how hash values are used to verify data integrity.
 - Understood the difference between hashing and encryption.
-
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 202932.png" src="https://github.com/user-attachments/assets/0db28b84-93d9-4b9b-8503-2a7732e4ea79" />
 Commands Practiced
 
 sha256sum filename.txt
