@@ -345,7 +345,7 @@ Skills Gained
 - Network Communication
 - Networking Concepts
 
-# Day 11 – 06-07-2026
+# Day 12 – 06-07-2026
 
 ## Topics Covered
 
