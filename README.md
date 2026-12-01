@@ -1026,6 +1026,7 @@ Testing Activities
 - Checked program outputs using different test inputs.
 - Identified and corrected errors.
 - Reviewed the overall functionality of the developed tools.
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/2c6ad969-48ae-411a-af34-c56eec655c10" />
 
 ## Testing Activities
 
@@ -1057,6 +1058,7 @@ Testing Activities
 - Added testing observations and project outcomes.
 - Prepared the final project presentation.
 - Reviewed the complete training journey and practical work.
+<img width="1043" height="746" alt="image" src="https://github.com/user-attachments/assets/8b1bc52f-3b1d-4f05-8a9e-ee07b2cbd61d" />
 
 ## Skills Gained
 
