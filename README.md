@@ -343,8 +343,7 @@ Skills Gained
 - TCP/IP Fundamentals
 - Network Communication
 - Networking Concepts
- src ="https://share.google/2JJuRQlLKVKWIO0rC"
-# Day 12 – 06-07-2026
+
 
 ## Topics Covered
 
