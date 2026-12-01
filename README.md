@@ -556,6 +556,7 @@ print("Welcome", name)
 - Practiced adding and removing elements.
 - Studied arithmetic, comparison and logical operators.
 - Explored how lists store multiple values.
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/7e561384-5f28-4569-8919-80c293a1604a" />
 
 Programs Practiced
 
@@ -589,6 +590,7 @@ print(numbers)
 - Studied sets and their unique elements.
 - Practiced basic tuple and set operations.
 - Understood the differences between lists, tuples and sets.
+<img width="1200" height="1000" alt="image" src="https://github.com/user-attachments/assets/a6970239-d347-45c4-aace-933e56b9bab7" />
 
 Programs Practiced
 
@@ -620,6 +622,7 @@ print(my_set)
 - Practiced creating and accessing dictionary elements.
 - Learned how to add, update and delete dictionary values.
 - Explored the use of dictionaries for storing structured information.
+<img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/17649a46-8210-4f2f-ba75-555559811595" />
 
 Programs Practiced
 
@@ -655,7 +658,7 @@ print(student["course"])
 - Practiced if, elif and else statements.
 - Explored decision-making in programming.
 - Developed basic programs using conditional logic.
-
+https://cdn.softwaretestinghelp.com/wp-content/qa/uploads/2019/05/if-else_statement_flowchart.png
 Programs Practiced
 
 number = int(input("Enter a number: "))
@@ -689,6 +692,7 @@ else:
 - Practiced iterating through sequences.
 - Studied break and continue statements.
 - Developed basic programs using loops.
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/08a95061-e886-4814-8141-5443e11ab35d" />
 
 Programs Practiced
 
@@ -723,6 +727,7 @@ while count <= 5:
 - Understood how Python interacts with the operating system.
 - Practiced checking the current working directory.
 - Learned basic directory management operations.
+<img width="1674" height="1292" alt="image" src="https://github.com/user-attachments/assets/19cb4c31-a2f4-414a-9163-91912aa39a01" />
 
 Programs Practiced
 
@@ -746,6 +751,7 @@ Skills Gained
 - Regular Expressions
 - Pattern Matching
 - Password Strength Checker
+<img width="1311" height="592" alt="image" src="https://github.com/user-attachments/assets/cf6bbabd-f308-412c-adf1-970e5de995b3" />
 
 ## What I Learned
 
@@ -781,6 +787,7 @@ else:
 - Reading and Writing Files
 - File Hashing
 - SHA-256
+<img width="1187" height="343" alt="image" src="https://github.com/user-attachments/assets/bd29b41c-36a7-422a-942b-5ddae3fc3318" />
 
 ## What I Learned
 
@@ -818,6 +825,7 @@ with open("sample.txt", "r") as file:
 - Practiced identifying changes in files through hash comparison.
 - Explored how file integrity monitoring works.
 - Understood the importance of maintaining original hash records.
+<img width="595" height="500" alt="image" src="https://github.com/user-attachments/assets/ea66d735-9a0a-430b-80f6-4d96935223bf" />
 
 Practical Work
 
@@ -849,6 +857,7 @@ Practical Work
 - Understood common warning signs of suspicious messages.
 - Learned how fake links and misleading websites can be identified.
 - Explored preventive measures to stay protected from phishing attacks.
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/18fcf97a-357d-49e8-8c3a-f35d4982a1ff" />
 
 ## Skills Gained
 
@@ -873,6 +882,7 @@ Practical Work
 - Learned how encrypted information is converted back into readable data.
 - Explored the importance of cryptographic keys.
 - Practiced a basic educational encryption-decryption program.
+<img width="1551" height="855" alt="image" src="https://github.com/user-attachments/assets/9e1bf66d-9cb3-49b4-a296-edef70cf55d2" />
 
 ## Skills Gained
 
