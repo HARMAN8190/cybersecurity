@@ -370,7 +370,7 @@ nmap -h
 - Network Scanning Concepts
 - Port Identification
 - Network Security Awareness
-
+![Image Description](https://share.google/2JJuRQlLKVKWIO0rC)
 # Day 13 – 07-07-2026
 
 ## Topics Covered
