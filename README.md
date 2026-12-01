@@ -302,7 +302,7 @@ nc example.com 80
 - LAN Concepts
 - Network Communication
 
-Day 11 – 05-07-2026
+#Day 11 – 05-07-2026
 
 Topics Covered
 
@@ -325,7 +325,7 @@ Skills Gained
 - Network Communication
 - Networking Concepts
 
-Day 12 – 06-07-2026
+#Day 12 – 06-07-2026
 
 Topics Covered
 
@@ -353,7 +353,7 @@ Skills Gained
 - Port Identification
 - Network Security Awareness
 
-Day 13 – 07-07-2026
+#Day 13 – 07-07-2026
 
 Topics Covered
 
@@ -377,7 +377,7 @@ Skills Gained
 - Symmetric and Asymmetric Encryption
 - Information Security
 
-Day 14 – 08-07-2026
+#Day 14 – 08-07-2026
 
 Topics Covered
 
@@ -406,7 +406,7 @@ Skills Gained
 - Data Representation
 - Cryptography Basics
 
-Day 15 – 09-07-2026
+#Day 15 – 09-07-2026
 
 Topics Covered
 
@@ -430,7 +430,7 @@ Skills Gained
 - Secure Communication
 - Key Exchange Fundamentals
 
-Day 16 – 10-07-2026
+#Day 16 – 10-07-2026
 
 Topics Covered
 
@@ -458,7 +458,7 @@ Skills Gained
 - Data Integrity Verification
 - Hashing Concepts
 
-Day 17 – 11-07-2026
+#Day 17 – 11-07-2026
 
 Topics Covered
 
@@ -481,7 +481,7 @@ Skills Gained
 - Data Protection
 - Cryptographic Concepts
 
-Day 18 – 12-07-2026
+#Day 18 – 12-07-2026
 
 Topics Covered
 
@@ -510,7 +510,7 @@ Skills Gained
 - Input and Output
 - Basic Programming
 
-Day 19 – 13-07-2026
+#Day 19 – 13-07-2026
 
 Topics Covered
 
@@ -543,7 +543,7 @@ Skills Gained
 - Indexing
 - Basic Programming Logic
 
-Day 20 – 14-07-2026
+#Day 20 – 14-07-2026
 
 Topics Covered
 
@@ -574,7 +574,7 @@ Skills Gained
 - Python Data Structures
 - Data Organization
 
-Day 21 – 15-07-2026
+#Day 21 – 15-07-2026
 
 Topics Covered
 
@@ -608,7 +608,7 @@ Skills Gained
 - Data Organization
 - Python Programming
 
-Day 22 – 16-07-2026
+#Day 22 – 16-07-2026
 
 Topics Covered
 
@@ -643,7 +643,7 @@ Skills Gained
 - Python Programming
 - Problem Solving
 
-Day 23 – 17-07-2026
+#Day 23 – 17-07-2026
 
 Topics Covered
 
@@ -677,7 +677,7 @@ Skills Gained
 - Program Control
 - Logical Thinking
 
-Day 24 – 18-07-2026
+#Day 24 – 18-07-2026
 
 Topics Covered
 
@@ -707,7 +707,7 @@ Skills Gained
 - File System Basics
 - Python Modules
 
-Day 25 – 19-07-2026
+#Day 25 – 19-07-2026
 
 Topics Covered
 
@@ -742,7 +742,7 @@ Skills Gained
 - Password Validation
 - Python Programming
 
-Day 26 – 20-07-2026
+#Day 26 – 20-07-2026
 
 Topics Covered
 
@@ -772,7 +772,7 @@ Skills Gained
 - SHA-256 Hashing
 - Data Integrity
 
-Day 27 – 21-07-2026
+#Day 27 – 21-07-2026
 
 Topics Covered
 
@@ -802,7 +802,7 @@ Skills Gained
 - Data Verification
 - Python File Operations
 
-Day 28 – 22-07-2026
+#Day 28 – 22-07-2026
 
 Topics Covered
 
@@ -826,7 +826,7 @@ Skills Gained
 - Link Safety Awareness
 - Cybersecurity Knowledge
 
-Day 29 – 23-07-2026
+#Day 29 – 23-07-2026
 
 Topics Covered
 
@@ -850,7 +850,7 @@ Skills Gained
 - Data Protection
 - Cryptography Fundamentals
 
-Day 30 – 24-07-2026
+#Day 30 – 24-07-2026
 
 Topics Covered
 
@@ -874,7 +874,7 @@ Skills Gained
 - Practical Knowledge
 - Security Assessment Fundamentals
 
-Day 31 – 25-07-2026
+#Day 31 – 25-07-2026
 
 Topics Covered
 
@@ -898,7 +898,7 @@ Skills Gained
 - Debugging
 - Problem Solving
 
-Day 32 – 26-07-2026
+#Day 32 – 26-07-2026
 
 Topics Covered
 
@@ -927,7 +927,7 @@ Skills Gained
 - Hash Verification
 - Error Detection
 
-Day 33 – 27-07-2026
+#Day 33 – 27-07-2026
 
 Topics Covered
 
@@ -958,7 +958,7 @@ Skills Gained
 - Result Analysis
 - Functional Verification
 
-Day 34 – 28-07-2026
+#Day 34 – 28-07-2026
 
 Topics Covered
 
@@ -989,7 +989,7 @@ Skills Gained
 - Debugging
 - Project Validation
 
-Day 35 – 29-07-2026
+#Day 35 – 29-07-2026
 
 Topics Covered
 
