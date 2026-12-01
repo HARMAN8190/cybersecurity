@@ -1,4 +1,4 @@
-oh# 🛡️ Cybersecurity Training Diary
+# 🛡️ Cybersecurity Training Diary
 
 This repository contains my daily learning progress during my cybersecurity training. It includes the concepts I learned, practical activities, tools used, and screenshots of my work.
 
