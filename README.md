@@ -392,7 +392,6 @@ nmap -h
 - Learned about asymmetric encryption using public and private keys.
 - Understood how cryptography protects sensitive information.
 <img width="1581" height="601" alt="" src="<"C:\Users\Dell\Pictures\Screenshots\Screenshot 2026-12-01 201154.png" />
-" />
 ## Skills Gained
 
 - Cryptography Fundamentals
