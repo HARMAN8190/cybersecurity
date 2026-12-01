@@ -907,6 +907,7 @@ Practical Work
 - Understood the purpose of password security tools.
 - Learned about file integrity verification tools.
 - Explored how different tools support cybersecurity assessments.
+<img width="1637" height="473" alt="image" src="https://github.com/user-attachments/assets/27a387c0-59cc-4cb6-8bf2-6262fcc7c789" />
 
 ## Skills Gained
 
@@ -931,6 +932,7 @@ Practical Work
 - Understood how to identify errors in Python programs.
 - Practiced checking expected and actual outputs.
 - Learned how debugging improves program reliability.
+<img width="948" height="841" alt="image" src="https://github.com/user-attachments/assets/180559de-803b-43c7-b72c-5f32bccdfe97" />
 
 ## Skills Gained
 
@@ -960,6 +962,14 @@ Testing Activities
 - File hash comparison testing.
 - Result verification.
 - Error identification.
+<img width="1172" height="685" alt="image" src="https://github.com/user-attachments/assets/d87e9d8f-2c51-410e-8b41-473f55ac4e6c" />
+
+
+<img width="662" height="570" alt="image" src="https://github.com/user-attachments/assets/aa50f8b7-68ee-4c86-ab39-b9efe0495437" />
+
+
+<img width="603" height="437" alt="image" src="https://github.com/user-attachments/assets/4d194dbd-6bee-4793-a2d7-a42046f7326e" />
+
 
 ## Skills Gained
 
@@ -984,6 +994,7 @@ Testing Activities
 - Explored OSINT toolkit functionality.
 - Verified information-gathering results using permitted public sources.
 - Reviewed the accuracy and functionality of the tools.
+<img width="1200" height="927" alt="image" src="https://github.com/user-attachments/assets/d079e79f-a9a4-4b2e-85b2-fbfb6c26228c" />
 
 ## Testing Activities
 
