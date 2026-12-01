@@ -415,7 +415,7 @@ nmap -h
 - Understood ASCII and hexadecimal representations.
 - Practiced converting encoded data into its original form.
 - Understood the difference between encoding and encryption.
-<img width="1920" height="1080" alt=""C:\Users\Dell\Pictures\Screenshots\Screenshot 2026-12-01 202427.png"" src="https://github.com/user-attachments/assets/0db28b84-93d9-4b9b-8503-2a7732e4ea79" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 202427.png" src="https://github.com/user-attachments/assets/0db28b84-93d9-4b9b-8503-2a7732e4ea79" />
 Practical Work
 
 - Practiced basic Base64 encoding and decoding.
