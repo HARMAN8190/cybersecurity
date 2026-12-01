@@ -336,6 +336,7 @@ Skills Gained
 - Learned how data travels between devices over a network.
 - Explored the functions of different networking layers.
 - Understood the importance of network models in communication.
+<img width="1581" height="601" alt="LAN Screenshot" src="https://sl.bing.net/ktUnm4V3ea4" />
 
 ## Skills Gained
 
@@ -370,7 +371,7 @@ nmap -h
 - Network Scanning Concepts
 - Port Identification
 - Network Security Awareness
-![Image Description](https://share.google/2JJuRQlLKVKWIO0rC)
+
 # Day 13 – 07-07-2026
 
 ## Topics Covered
