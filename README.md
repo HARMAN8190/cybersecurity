@@ -320,7 +320,542 @@ Skills Gained
 - Network Scanning Concepts
 - Port Identification
 - Network Security Awareness
+## **Day 11 – 05-07-2026**
 
+### **Topics Covered**
+- Google Dorking
+- Advanced Google Search Techniques
+
+### **What I Learned**
+- Learned about Google Dorking.
+- Understood how Google search operators work.
+- Explored operators such as site:, filetype: and intitle:.
+- Learned how to find publicly available information.
+- Understood responsible information gathering.
+
+### **Practical Diagram**
+
+![Google Dorking](https://placehold.co/800x400/png?text=Google+Dorking+Search+Operators)
+
+*Figure: Google Dorking Search Techniques.*
+
+---
+
+## **Day 12 – 06-07-2026**
+
+### **Topics Covered**
+- Introduction to Nmap
+- Network Scanning
+
+### **What I Learned**
+- Learned about the Nmap tool.
+- Understood the purpose of network scanning.
+- Learned about open and closed ports.
+- Understood how Nmap identifies network services.
+- Explored basic Nmap commands.
+
+### **Practical Diagram**
+
+![Nmap](https://placehold.co/800x400/png?text=Nmap+Network+Scanning)
+
+*Figure: Basic Network Scanning Using Nmap.*
+
+---
+
+## **Day 13 – 07-07-2026**
+
+### **Topics Covered**
+- Nmap Scanning Techniques
+- Port and Service Detection
+
+### **What I Learned**
+- Learned about different Nmap scanning techniques.
+- Understood the concept of port scanning.
+- Learned how to identify network services.
+- Explored basic scanning options.
+- Understood authorized network scanning.
+
+### **Practical Diagram**
+
+![Port Scanning](https://placehold.co/800x400/png?text=Open+Closed+Filtered+Ports)
+
+*Figure: Port Scanning and Service Detection.*
+
+---
+
+## **Day 14 – 08-07-2026**
+
+### **Topics Covered**
+- Introduction to Cryptography
+- Encryption and Decryption
+
+### **What I Learned**
+- Learned the basic concept of cryptography.
+- Understood encryption and decryption.
+- Learned about plaintext and ciphertext.
+- Understood how encryption protects information.
+- Learned the importance of data confidentiality.
+
+### **Practical Diagram**
+
+![Cryptography](https://placehold.co/800x400/png?text=Plaintext+Encryption+Ciphertext+Decryption)
+
+*Figure: Encryption and Decryption Process.*
+
+---
+
+## **Day 15 – 09-07-2026**
+
+### **Topics Covered**
+- Encoding and Decoding
+- Base64 Encoding
+
+### **What I Learned**
+- Understood encoding and decoding.
+- Learned about Base64 encoding.
+- Practiced basic encoding and decoding.
+- Understood the difference between encoding and encryption.
+- Learned how encoded data is represented.
+
+### **Practical Diagram**
+
+![Base64](https://placehold.co/800x400/png?text=Base64+Encoding+and+Decoding)
+
+*Figure: Base64 Encoding and Decoding Process.*
+
+---
+
+## **Day 16 – 10-07-2026**
+
+### **Topics Covered**
+- Cryptographic Keys
+- Symmetric and Asymmetric Encryption
+
+### **What I Learned**
+- Learned about cryptographic keys.
+- Understood public and private keys.
+- Learned about symmetric encryption.
+- Understood asymmetric encryption.
+- Learned the importance of secure key management.
+
+### **Practical Diagram**
+
+![Cryptographic Keys](https://placehold.co/800x400/png?text=Symmetric+vs+Asymmetric+Encryption)
+
+*Figure: Symmetric and Asymmetric Encryption.*
+
+---
+
+## **Day 17 – 11-07-2026**
+
+### **Topics Covered**
+- Hashing
+- Hash Functions
+- MD5 and SHA-256
+
+### **What I Learned**
+- Learned about hashing and hash functions.
+- Understood fixed-length hash values.
+- Explored MD5 and SHA-256 algorithms.
+- Understood the difference between hashing and encryption.
+- Learned how hashing helps verify data integrity.
+
+### **Practical Diagram**
+
+![Hashing](https://placehold.co/800x400/png?text=Input+Data+SHA256+Hash+Value)
+
+*Figure: SHA-256 Hash Generation.*
+
+---
+
+## **Day 18 – 12-07-2026**
+
+### **Topics Covered**
+- Introduction to Python
+- Python Basics
+
+### **What I Learned**
+- Started learning Python programming.
+- Understood basic Python syntax.
+- Learned how to use the print() function.
+- Practiced writing simple Python programs.
+- Understood the importance of Python in cybersecurity.
+
+### **Practical Diagram**
+
+![Python](https://placehold.co/800x400/png?text=Python+Program+and+Output)
+
+*Figure: Execution of a Basic Python Program.*
+
+---
+
+## **Day 19 – 13-07-2026**
+
+### **Topics Covered**
+- Python Variables
+- Data Types
+- Operators
+
+### **What I Learned**
+- Learned how to create and use variables.
+- Explored integer, float, string and boolean data types.
+- Understood arithmetic operators.
+- Practiced comparison and logical operators.
+- Created simple Python programs.
+
+### **Practical Diagram**
+
+![Python Data Types](https://placehold.co/800x400/png?text=Python+Variables+and+Data+Types)
+
+*Figure: Python Variables and Data Types.*
+
+---
+
+## **Day 20 – 14-07-2026**
+
+### **Topics Covered**
+- Python Lists
+- Tuples
+- Sets
+- Dictionaries
+
+### **What I Learned**
+- Learned about Python lists and their operations.
+- Understood the difference between lists and tuples.
+- Learned how sets store unique values.
+- Understood dictionaries and key-value pairs.
+- Practiced using Python data structures.
+
+### **Practical Diagram**
+
+![Python Collections](https://placehold.co/800x400/png?text=List+Tuple+Set+Dictionary)
+
+*Figure: Python Data Structures.*
+
+---
+
+## **Day 21 – 15-07-2026**
+
+### **Topics Covered**
+- Conditional Statements
+- Loops
+- If, Elif and Else
+
+### **What I Learned**
+- Learned about conditional statements in Python.
+- Understood the use of if, elif and else.
+- Practiced for and while loops.
+- Learned how loops execute repeated statements.
+- Created simple programs using conditions and loops.
+
+### **Practical Diagram**
+
+![Python Flowchart](https://placehold.co/800x400/png?text=Python+If+Else+and+Loops+Flowchart)
+
+*Figure: Python Conditional Statements and Loops.*
+
+---
+
+## **Day 22 – 16-07-2026**
+
+### **Topics Covered**
+- Python OS Module
+- Python RE Module
+
+### **What I Learned**
+- Learned about the Python OS module.
+- Understood basic file and directory operations.
+- Explored the RE module.
+- Learned about regular expressions.
+- Practiced basic text pattern matching.
+
+### **Practical Diagram**
+
+![Python Modules](https://placehold.co/800x400/png?text=Python+OS+and+RE+Modules)
+
+*Figure: Working of Python OS and RE Modules.*
+
+---
+
+## **Day 23 – 17-07-2026**
+
+### **Topics Covered**
+- Password Strength Checker
+- Password Security
+
+### **What I Learned**
+- Learned about password security.
+- Understood the characteristics of strong passwords.
+- Explored uppercase, lowercase, numbers and special characters.
+- Learned how to check password strength using Python.
+- Understood the importance of strong passwords.
+
+### **Practical Diagram**
+
+![Password Checker](https://placehold.co/800x400/png?text=Password+Strength+Checker+Workflow)
+
+*Figure: Password Strength Checker Workflow.*
+
+---
+
+## **Day 24 – 18-07-2026**
+
+### **Topics Covered**
+- Python File Handling
+- Reading and Writing Files
+
+### **What I Learned**
+- Learned how to open and close files in Python.
+- Understood different file modes.
+- Practiced reading data from text files.
+- Learned how to write and append information.
+- Understood the importance of file handling.
+
+### **Practical Diagram**
+
+![File Handling](https://placehold.co/800x400/png?text=Python+File+Handling+Workflow)
+
+*Figure: Reading and Writing Files in Python.*
+
+---
+
+## **Day 25 – 19-07-2026**
+
+### **Topics Covered**
+- File Hashing
+- File Integrity Verification
+- SHA-256 Algorithm
+
+### **What I Learned**
+- Learned about file integrity verification.
+- Understood how hashing helps identify file modifications.
+- Practiced generating SHA-256 hashes.
+- Compared original and calculated hash values.
+- Understood digital evidence integrity.
+
+### **Practical Diagram**
+
+![File Integrity](https://placehold.co/800x400/png?text=SHA256+File+Integrity+Verification)
+
+*Figure: File Integrity Verification Using SHA-256.*
+
+---
+
+## **Day 26 – 20-07-2026**
+
+### **Topics Covered**
+- Introduction to Phishing
+- Phishing Attacks
+- Email Security
+
+### **What I Learned**
+- Learned about phishing attacks.
+- Understood how fake messages deceive users.
+- Explored common signs of suspicious emails.
+- Learned how to identify suspicious links.
+- Understood basic phishing prevention techniques.
+
+### **Practical Diagram**
+
+![Phishing](https://placehold.co/800x400/png?text=Phishing+Email+Detection)
+
+*Figure: Identification of Phishing Emails.*
+
+---
+
+## **Day 27 – 21-07-2026**
+
+### **Topics Covered**
+- Encryption Using Python
+- Decryption
+- Data Security
+
+### **What I Learned**
+- Learned how Python can be used for encryption.
+- Understood the process of encryption and decryption.
+- Explored basic encryption examples.
+- Learned about encryption keys.
+- Understood how encryption protects sensitive information.
+
+### **Practical Diagram**
+
+![Python Encryption](https://placehold.co/800x400/png?text=Python+Encryption+and+Decryption)
+
+*Figure: Python Encryption and Decryption Process.*
+
+---
+
+## **Day 28 – 22-07-2026**
+
+### **Topics Covered**
+- Cybersecurity Tools
+- Security Analysis Tools
+
+### **What I Learned**
+- Explored different cybersecurity tools.
+- Understood the purpose of security tools.
+- Learned about tools used for network analysis.
+- Understood how tools help identify security issues.
+- Learned the importance of using cybersecurity tools responsibly.
+
+### **Practical Diagram**
+
+![Cybersecurity Tools](https://placehold.co/800x400/png?text=Cybersecurity+Tools+and+Their+Uses)
+
+*Figure: Overview of Cybersecurity Tools.*
+
+---
+
+## **Day 29 – 23-07-2026**
+
+### **Topics Covered**
+- Project Planning
+- Project Development
+
+### **What I Learned**
+- Learned the importance of project planning.
+- Identified the main objectives of the project.
+- Organized the project requirements.
+- Understood the importance of selecting suitable technologies.
+- Planned the basic project structure.
+
+### **Practical Diagram**
+
+![Project Planning](https://placehold.co/800x400/png?text=Project+Planning+Workflow)
+
+*Figure: Project Planning and Development Workflow.*
+
+---
+
+## **Day 30 – 24-07-2026**
+
+### **Topics Covered**
+- Project Implementation
+- Python Programming
+- Feature Development
+
+### **What I Learned**
+- Started implementing the planned project features.
+- Learned how to organize Python code.
+- Worked on different project components.
+- Understood input and output handling.
+- Practiced identifying and correcting programming errors.
+
+### **Practical Diagram**
+
+![Implementation](https://placehold.co/800x400/png?text=Project+Implementation+Workflow)
+
+*Figure: Project Implementation Process.*
+
+---
+
+## **Day 31 – 25-07-2026**
+
+### **Topics Covered**
+- Project Testing
+- Debugging
+- Error Identification
+
+### **What I Learned**
+- Learned about software testing.
+- Tested different project functionalities.
+- Identified errors during program execution.
+- Practiced debugging and correcting errors.
+- Understood the importance of testing different inputs.
+
+### **Practical Diagram**
+
+![Testing](https://placehold.co/800x400/png?text=Software+Testing+and+Debugging)
+
+*Figure: Software Testing and Debugging Process.*
+
+---
+
+## **Day 32 – 26-07-2026**
+
+### **Topics Covered**
+- Project Verification
+- Output Analysis
+- Functionality Checking
+
+### **What I Learned**
+- Verified the working of project features.
+- Checked whether expected outputs were generated.
+- Reviewed different project components.
+- Analyzed the generated results.
+- Understood the importance of project accuracy.
+
+### **Practical Diagram**
+
+![Verification](https://placehold.co/800x400/png?text=Expected+vs+Actual+Output)
+
+*Figure: Project Output Verification.*
+
+---
+
+## **Day 33 – 27-07-2026**
+
+### **Topics Covered**
+- Project Documentation
+- Technical Writing
+
+### **What I Learned**
+- Learned the importance of project documentation.
+- Prepared information about project objectives.
+- Organized details of tools and technologies.
+- Documented project implementation and testing.
+- Organized screenshots and project-related information.
+
+### **Practical Diagram**
+
+![Documentation](https://placehold.co/800x400/png?text=Project+Documentation+Structure)
+
+*Figure: Project Documentation Structure.*
+
+---
+
+## **Day 34 – 28-07-2026**
+
+### **Topics Covered**
+- Project Presentation
+- Project Review
+
+### **What I Learned**
+- Learned how to organize presentation content.
+- Prepared an overview of the project.
+- Reviewed the main project features.
+- Practiced explaining technical concepts.
+- Improved technical communication and presentation skills.
+
+### **Practical Diagram**
+
+![Presentation](https://placehold.co/800x400/png?text=Project+Presentation+Structure)
+
+*Figure: Project Presentation Workflow.*
+
+---
+
+## **Day 35 – 29-07-2026**
+
+### **Topics Covered**
+- Final Project Review
+- Training Summary
+- Learning Outcomes
+
+### **What I Learned**
+- Revised the concepts learned during cybersecurity training.
+- Reviewed important cybersecurity fundamentals.
+- Improved my understanding of Python programming.
+- Gained knowledge of network scanning and cryptography.
+- Learned about phishing awareness and file integrity.
+- Organized project documentation and screenshots.
+- Improved my practical cybersecurity knowledge.
+
+### **Practical Diagram**
+
+![Training Summary](https://placehold.co/800x400/png?text=Cybersecurity+Training+Learning+Outcomes)
+
+*Figure: Cybersecurity Training Summary.*
 
 
 
